@@ -1,0 +1,10 @@
+private/
+pilot/
+__pycache__/
+*.enc
+*.gpx
+*.csv
+*.json
+!experimental_results.csv
+!statistical_analysis.csv
+!experimental_results.json

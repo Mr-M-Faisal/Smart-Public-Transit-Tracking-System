@@ -1,0 +1,17 @@
+experiment,gap,baseline,n,nonzero,median_delta,HL,median_low,median_high,p,holm
+field-Pending-0s,0,B0,Pending,Pending,Pending,Pending,Pending,Pending,Pending,Pending
+field-Pending-0s,0,B1,Pending,Pending,Pending,Pending,Pending,Pending,Pending,Pending
+field-Pending-0s,0,B2,Pending,Pending,Pending,Pending,Pending,Pending,Pending,Pending
+field-Pending-0s,0,B3,Pending,Pending,Pending,Pending,Pending,Pending,Pending,Pending
+field-Pending-10s,10,B0,Pending,Pending,Pending,Pending,Pending,Pending,Pending,Pending
+field-Pending-10s,10,B1,Pending,Pending,Pending,Pending,Pending,Pending,Pending,Pending
+field-Pending-10s,10,B2,Pending,Pending,Pending,Pending,Pending,Pending,Pending,Pending
+field-Pending-10s,10,B3,Pending,Pending,Pending,Pending,Pending,Pending,Pending,Pending
+field-Pending-20s,20,B0,Pending,Pending,Pending,Pending,Pending,Pending,Pending,Pending
+field-Pending-20s,20,B1,Pending,Pending,Pending,Pending,Pending,Pending,Pending,Pending
+field-Pending-20s,20,B2,Pending,Pending,Pending,Pending,Pending,Pending,Pending,Pending
+field-Pending-20s,20,B3,Pending,Pending,Pending,Pending,Pending,Pending,Pending,Pending
+field-Pending-30s,30,B0,Pending,Pending,Pending,Pending,Pending,Pending,Pending,Pending
+field-Pending-30s,30,B1,Pending,Pending,Pending,Pending,Pending,Pending,Pending,Pending
+field-Pending-30s,30,B2,Pending,Pending,Pending,Pending,Pending,Pending,Pending,Pending
+field-Pending-30s,30,B3,Pending,Pending,Pending,Pending,Pending,Pending,Pending,Pending

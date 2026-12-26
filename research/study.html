@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>Smart Safar • Pilot</title>
+  <style>
+    body {
+      font: 17px system-ui;
+      background: #eff5f5;
+      color: #132946;
+      max-width: 30rem;
+      margin: 0 auto;
+      padding: 16px;
+    }
+    section {
+      background: white;
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 12px;
+    }
+    input,
+    select,
+    button {
+      font: inherit;
+      padding: 12px;
+      border: 1px solid #adc3c7;
+      border-radius: 9px;
+      margin: 4px 0;
+      box-sizing: border-box;
+    }
+    input:not([type="checkbox"]),
+    select {
+      width: 100%;
+    }
+    button {
+      background: #075652;
+      color: white;
+      min-height: 52px;
+    }
+    #events button {
+      width: 48%;
+    }
+    #note {
+      color: #892e14;
+    }
+    small {
+      letter-spacing: 2px;
+    }
+    h1 {
+      margin: 6px 0;
+    }
+    output {
+      display: block;
+      font-weight: bold;
+      margin: 12px 0;
+    }
+  </style>
+  <small>SMART SAFAR / FIELD STUDY</small>
+  <h1>Trip recorder</h1>
+  <p>
+    For research staff only. Drivers must never operate this screen while
+    moving.
+  </p>
+  <output id="state"></output>
+  <p role="alert" id="note"></p>
+  <section id="setup">
+    <label
+      >Role<select id="role">
+        <option>observer</option>
+        <option>driver</option>
+        <option>reference</option>
+      </select></label
+    >
+    <label>Trip code<input id="id" /></label
+    ><label>Route code<input id="route" /></label
+    ><label>Direction code<input id="direction" /></label>
+    <label>Device model (optional)<input id="device" maxlength="60" /></label>
+    <label
+      >Clock correction in ms (reference minus phone)<input
+        type="number"
+        id="offset"
+    /></label>
+    <label
+      ><input type="checkbox" id="ok" /> Approval and consent verified</label
+    ><br />
+    <button id="start">Start trip</button>
+  </section>
+  <section id="record" hidden>
+    <div id="events">
+      <label
+        >Stop index, starting at 1<input
+          id="stop"
+          type="number"
+          min="1"
+          value="1"
+      /></label>
+      <button>Arrival</button> <button>Departure</button> <button>Pass</button>
+      <button>Traffic</button> <button>Detour</button> <button>Incident</button>
+    </div>
+    <p id="help"></p>
+    <button id="end">End trip</button>
+  </section>
+  <section>
+    <label
+      >Export passphrase<input id="secret" type="password" autocomplete="off"
+    /></label>
+    <button id="json">Encrypted JSON</button>
+    <button id="csv">Encrypted CSV</button>
+    <p>
+      <button id="clear" style="background: #87381e">Clear local trip</button>
+    </p>
+  </section>
+  <script type="module" src="study.js"></script>
+</html>
